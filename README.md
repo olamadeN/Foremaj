@@ -1,5 +1,7 @@
 # FOREMAJ Nigeria Limited — Corporate Website
 
+![Project preview](./public/website-preview.png)
+
 A responsive corporate website developed for **FOREMAJ Nigeria Limited**, a Nigerian company specialising in the sourcing and export of agricultural and food products.
 
 The website presents the company's offerings, communicates its services and provides prospective customers and partners with information on how to get in touch.
