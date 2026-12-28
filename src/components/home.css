@@ -4,7 +4,6 @@
     background: linear-gradient(90deg, #001506 0%, rgba(0, 107, 56, 0.17)), url(../images/homepage/banner.png);
     background-repeat: no-repeat;
     background-size: cover;
-   /*  position: absolute; */
 }
 .bannerTxt{
     position: relative;
@@ -21,6 +20,7 @@
     margin-bottom:60px;
 }
 
+
 /* home section 1 */
 .homeSection1{
     height:auto;
@@ -35,12 +35,10 @@
     top:80px;
     display:grid;
     grid-template-columns: 1fr 1fr;
-    
 }
 .rightTxt{
     margin-top:60px;
-    width: 100%;
-    
+    width: 100%; 
 }
 .rightImg{
     border-radius: 1.875rem;
@@ -83,6 +81,8 @@
     width: 5.4156rem;
     margin-bottom: 10px;
 }
+
+
 /* home section 2 */
 .homeSection2{
     height:auto;
@@ -110,10 +110,8 @@
     border-radius: 2rem;
     background: rgba(255, 255, 255, 0.76);
     padding: 9.5%;
-    
 }
 .pCardImg{
-    /* border-radius: 25.557rem; */
     width: 60%;
 }
 .cardSubHead{
@@ -132,6 +130,8 @@
 #homeSect2btn{
     margin-bottom: 70px;
 }
+
+
 /* home section 3 */
 .homeSection3{
     height: 637px;
@@ -141,8 +141,6 @@
     background-repeat:no-repeat;
     text-align: center;
     position: relative;
-    /* margin-bottom: -352.9px; */
-    /* border: #001506 2px solid; */
 }
 .homesect3Form{
     position: absolute;
@@ -210,11 +208,9 @@ textarea::placeholder  {
 @media screen and (max-width: 992px) {
     .homeSection3{
          height: 380px;
-        /* border: #001506 2px solid; */
     }
     .banner{
         height: 572px;
-       
     }
     .homesect3Form{
         top: 5%;
@@ -233,11 +229,8 @@ textarea::placeholder  {
     .productCards{
         grid-template-columns: 1fr 1fr;
     }
-    
-    
     .homesect3Form{
         top: 5px;
-        
     }
 }
 @media screen and (max-width: 576px) {
@@ -251,21 +244,17 @@ textarea::placeholder  {
     #homeH1{
         margin-bottom:20px;
         margin-top: 10px;
-        
     }
     #homeLead{
         margin-bottom: 30px;
     }
-      
     .homeSection1{
         padding-bottom: 30% !important;
         padding: 3%;
     }
     .rightImg{
-        
         margin-top: 27px;
         margin-bottom: 25px;
-       
     }
     .left{
         top:20px;
@@ -276,15 +265,10 @@ textarea::placeholder  {
     }
     .heritageCard{
         width: 100%;
-        
     }
     .productCards{
         grid-template-columns: 1fr;
-        
     }
-/*     .homeSection2{
-        margin-top: 70px;
-    } */
     #homeSect2btn{
         margin-top: 70px;
     }
