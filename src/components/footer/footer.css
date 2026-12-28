@@ -19,7 +19,6 @@ section.footer{
 .p1Txt{
     font-size: 1.025rem;
 }
-
 .footSocials{
     display: flex;
 }
@@ -61,7 +60,6 @@ section.footer{
     gap: 50px;
 }
 .mainImg{
-    
     width: 35%;
 }
 #fb{
@@ -78,9 +76,6 @@ section.footer{
         padding:0.458rem 1.738rem;
     }
 }
-@media screen and (max-width: 1200px) {
-
-}
 @media screen and (max-width: 992px) {
     .footSocials{
         flex-direction: column;
@@ -90,12 +85,6 @@ section.footer{
         left: 55%;
         padding:0.458rem 1.038rem;
     }
-}
-@media screen and (max-width: 770px) {
-
-
-
-
 }
 @media screen and (max-width: 576px) {
     .footGrid{
@@ -116,7 +105,6 @@ section.footer{
         padding:0.458rem 1.038rem;
     }
     .mainImg{
-    
         display: none;
     }
     .fsSpan{
