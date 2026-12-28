@@ -21,16 +21,12 @@ h2{
 }
 .section{
   width:100%;
-  /* width:78%; */
   margin:auto auto;
  
 }
 .section2{
   width:78% !important;
-/*   width:72%; */
   margin:auto auto;
-  /* border: solid 2px black; */
- /*  overflow-y: hidden */;
 }
 p.body{
   font-size:1.12rem;
