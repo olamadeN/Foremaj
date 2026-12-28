@@ -8,12 +8,8 @@
 .contCard{
     text-align: center;
     top: -200px !important;
-
 }
-
 .contCardImg{
-    /* border-radius: 25.557rem; */
-/*     border: #001506 1px solid; */
     margin: auto 33%;
     width: auto;
 }
@@ -35,7 +31,6 @@
 @media screen and (max-width: 992px) {
     .pBannerTxt{
         top:80px;
-       
     }
     #C01 .green{
         height: auto;
